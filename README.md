@@ -1,58 +1,25 @@
-## Hi there 👋 I'm Sebastián (aka Kroder)
+## Hi there 👋 I'm Sebastián Richiardi (aka Kroder)
 
-💻 I'm a **Freelance Software Developer** with a strong foundation in web technologies and a passion for building creative, functional solutions.  
-🎓 I'm currently studying **Civil Computer Engineering** at **UTFSM (Federico Santa María Technical University)** in Chile.  
-👨‍🏫 I also work as a **tech workshop instructor**, sharing knowledge with high school students to inspire the next generation of creators.  
+**Software & Platform Architect** · Chile  
+*I design systems. My agents do the typing.*
 
-🚀 Looking to collaborate, learn, and contribute to meaningful projects!
+> I focus on how services fit together, where they run, and what happens when one fails.
 
-## My Skills
+## About Me
 
-<h4> Languages </h4>
-<span>
-  <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white">
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white">
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-</span>
+- 💻 **Software & Platform Architect** studying **Computer Engineering** at **UTFSM (Federico Santa María Technical University)** in Chile.
+- ⚙️ Focused primarily on **backend development**, **infrastructure**, **distributed systems**, and **cybersecurity**.
+- 🛠️ Particularly interested in **Go**, **cloud-native architectures**, **infrastructure automation**, and **DevSecOps** — I also like **Rust** and whatever language is trending this week.
+- 🚀 Aiming to build **secure, maintainable, and resilient systems** by combining software development with infrastructure and solid engineering practices.
 
-<h4> Frameworks, Platforms & Libraries</h4>
-<span>
-  <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
-  <img src="https://img.shields.io/badge/tailwindcss-%2338BDF8.svg?style=for-the-badge&logo=tailwind-css&logoColor=white">
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white">
-  <img src="https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white">
-</span>
+## Let's Connect
 
-<h4> Databases, Tools and Technologies </h4>
-<span>
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white">
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white">
-</span>
-<br>
-<span>
-  <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white">
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white">
-  <img src="https://img.shields.io/badge/Protobuf-4688fd?style=for-the-badge&logo=google&logoColor=white">
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white">
-</span>
-<br>
-
-## Socials
-<a href="https://discordapp.com/users/279720232887648256/" target="_blank"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="discord"></a>
-<a href="https://www.linkedin.com/in/sebastian-richiardi/" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"></a>
+<p>
+  <a href="https://kroder.dev" target="_blank"><img src="https://img.shields.io/badge/kroder.dev-0F1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Website"></a>
+  <a href="mailto:sebastian.richiardi@kroder.dev"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/sebastian-richiardi/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://discordapp.com/users/279720232887648256/" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
 
 ## GitHub Stats
 
@@ -61,18 +28,3 @@
   <img src="./profile/top-langs.svg" width="300" height="189" alt="KroderDev's Top Languages">
   <img src="./profile/streak.svg" width="780" height="189" alt="KroderDev's Streak">
 </div>
-
-<!--
-**KroderDev/KroderDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
